@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #111;
+   /* flex biar carousel di tengah layar*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+/* div utama carousel */
+.carousel {
+  width: 600px;
+  height: 300px;
+  /* buat hidden agar slide yang keluar gak kelihatan*/
+  overflow: hidden; 
+  position: relative;
+  border-radius: 8px;
+  background: #000;
+}
+
+.slides {
+  display: flex;
+  width: 400%; /* buat 400% karena ada 4 slide*/
+}
+
+/* style dasar masing-masing slide */
+.slide {
+  width: 600px;
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* warna masing-masing slide */
+.s1 { background: crimson; }
+.s2 { background: royalblue; }
+.s3 { background: seagreen; }
+.s4 { background: orange; }
+
+/* tombol navigasi */
+button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* posisi tombol */
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* efek hover */
+button:hover {
+  background: rgba(0,0,0,0.8);
+}
